@@ -15,7 +15,8 @@ def simulate():
 
     for i in range(9):
         cu = 3 * (c[0,i]*u0[0] + c[1,i]*u0[1])
-        f[:,:,i] = rho0 * w[i] * (1 + cu + 0.5*cu**2 - 1.5*(u0[0]**2+u0[1]**2))
+        u2 = u0[0]**2 + u0[1]**2
+        f[:,:,i] = rho0 * w[i] * (1 + cu + 0.5*cu**2 - 1.5*u2)
 
     # Simulation loop
     for step in range(5):
