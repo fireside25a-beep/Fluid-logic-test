@@ -37,3 +37,7 @@ Final velocity at node (5,5): 0.1
 ## 🔒 Safety Note
 
 This repository contains a small educational implementation of the D2Q9 Lattice Boltzmann Method for benchmarking LLM-generated code. It contains no application infrastructure, proprietary engines, confidential datasets, or security credentials.
+
+License
+
+MIT
